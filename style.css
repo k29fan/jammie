@@ -1,0 +1,11 @@
+@font-face{font-family:Archivo;font-weight:300;src:url(archivo-light.ttf)}
+@font-face{font-family:Archivo;font-weight:400;src:url(archivo.ttf)}
+*{box-sizing:border-box}
+body{margin:0;background:#141210;color:#F2ECE4;font:400 18px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 20px 96px}
+h1{font-weight:300;font-size:44px;line-height:1.1;letter-spacing:-.6px;margin:0 0 12px}
+h2{font-weight:300;font-size:27px;line-height:1.25;margin:52px 0 10px;padding-top:24px;border-top:1px solid #36312B}
+p,ul{margin:0 0 16px}ul{padding-left:20px}li{margin-bottom:8px}
+.quiet{color:#A39A8E}a{color:#FFB547}
+strong{font-weight:400;color:#FFB547}
+nav{margin-bottom:56px}nav a{margin-right:20px}
